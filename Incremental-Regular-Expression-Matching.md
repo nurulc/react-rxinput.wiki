@@ -16,7 +16,7 @@ Now type an invalid character '2-', the '-' character is not allowed here
 
     rx.match('-'); // => false , i.e. it did not accept the character
  
-add some more valid characters
+add some more valid characters and an invalid one
    
     rx.match('1'); // => true ,  matched '21...'
     rx.match('2'); // =>  true   matched '212..'
@@ -24,7 +24,7 @@ add some more valid characters
     
     rx.match('-'); // => true , matched '212-...'
 
-_and so on ...._ Until we get to the ned
+_and so on ...._ Until we get to the end
  
     rx.match('3'); // => true,  matched '212-409-5123'
     
