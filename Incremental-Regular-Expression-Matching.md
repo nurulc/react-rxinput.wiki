@@ -34,9 +34,11 @@ _and so on ...._ Until we get to the end
 
 The match can be in one of 3 states:
 
+    rx.state()
+
 1. DONE _The match is complete, no more characters will be accepted_
 1. MORE _The matcher need more input before we have a success match_
-1. MAYBE _The matcheing is successful, but it will allow more characters to be entered__
+1. MAYBE _The matching is successful, but it will allow more characters to be entered_
 
 
 ### Extension to support input Mask
