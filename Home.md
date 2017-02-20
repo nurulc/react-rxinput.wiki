@@ -9,13 +9,10 @@ on the other hand
 
     rx.test('Blue'); // returns a true
 
+So you cannot use a regular expression to check for a partial match. So suppose we want to validate a US phone number:
 
+   rx = /[0-9]{3}-[0-9]{3}-[0-9]{4}/;  // note [0-9] could be replaces '\d', but it is less clear
 
-
-
-
-
-So you cannot use a regular expression to check for a partial match. 
 
 
 
