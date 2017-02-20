@@ -33,6 +33,7 @@ _and so on ...._ Until we get to the end
 ### State of the match
 
 The match can be in one of 3 states:
+
 1. DONE _The match is complete, no more characters will be accepted_
 1. MORE _The matcher need more input before we have a success match_
 1. MAYBE _The matcheing is successful, but it will allow more characters to be entered__
