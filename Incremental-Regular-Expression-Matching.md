@@ -8,7 +8,7 @@ _Incremental Regular expression matching_
     // example match a US phone number
     var rx = incrRegEx( /\\d{3}-\\d{3}-\\d{4}/ );
 
-    // we are trying to match '212-409-5123'
+we are trying to match '212-409-5123'
 
     rx.match('2'); // => true,  matched "2..."
     rx.match('-'); // => false , i.e. it did not accept the character
