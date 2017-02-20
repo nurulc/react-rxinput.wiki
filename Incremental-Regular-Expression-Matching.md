@@ -11,6 +11,9 @@ _Incremental Regular expression matching_
 we are trying to match '**_212-409-5123_**'
 
     rx.match('2'); // => true,  matched "2..."
+
+Now type an invalid character '2-', the '-' character is not allowed here
+
     rx.match('-'); // => false , i.e. it did not accept the character
     
     rx.match('1'); // => true ,  matched '21...'
