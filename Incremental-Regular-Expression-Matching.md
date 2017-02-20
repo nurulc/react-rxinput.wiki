@@ -18,8 +18,9 @@ we are trying to match '**_212-409-5123_**'
     rx.match('4'); // =>  false , expected '-'
     
     rx.match('-'); // => true , matched '212-...'
-    ....
-    
+
+_and so on ...._ Until we get to the ned
+ 
     rx.match('3'); // => true,  matched '212-409-5123'
     
     rx.state() === DONE; // true
