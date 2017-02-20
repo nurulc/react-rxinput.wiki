@@ -1,4 +1,30 @@
-### How to use the API
+### How to use the API 
+_Incremental Regular expression matching_
+
+### Code Example
+
+    import {incrRegEx, DONE} from 'incr-regex-package';
+    
+    // example match a US phone number
+    var rx = incrRegEx( /\\d{3}-\\d{3}-\\d{4}/ );
+
+    // we are trying to match '212-409-5123'
+
+    rx.match('2'); // => true,  matched "2..."
+    rx.match('-'); // => false , i.e. it did not accept the character
+    
+    rx.match('1'); // => true ,  matched '21...'
+    rx.match('2'); // =>  true   matched '212..'
+    rx.match('4'); // =>  false , expected '-'
+    
+    rx.match('-'); // => true , matched '212-...'
+    ....
+    
+    rx.match('3'); // => true,  matched '212-409-5123'
+    
+    rx.state() === DONE; // true
+
+
 
 
 ### Extension to support input Mask
