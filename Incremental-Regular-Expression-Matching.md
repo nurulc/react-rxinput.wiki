@@ -15,7 +15,9 @@ we are trying to match '**_212-409-5123_**'
 Now type an invalid character '2-', the '-' character is not allowed here
 
     rx.match('-'); // => false , i.e. it did not accept the character
-    
+ 
+add some more valid characters
+   
     rx.match('1'); // => true ,  matched '21...'
     rx.match('2'); // =>  true   matched '212..'
     rx.match('4'); // =>  false , expected '-'
